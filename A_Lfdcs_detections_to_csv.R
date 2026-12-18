@@ -50,7 +50,7 @@ lfdcs_dataHF <- read.csv(paste0(r"(R:\Science\CetaceanOPPNoise\CetaceanOPPNoise_
 
 sp_HF_code <- c("1"="Bb","2"="Bb","3"="Bb","5"="Eg",'6'="Eg",'7'="Eg",'8'="Eg",'9'="Eg",
                 '15'="Mn",'16'="Mn",'17'="Mn",'18'="Mn",'19'="Mn",'20'="Mn",
-                '30'="BmA",'31'="BmA",'32'="BmA",'33'="BmA",'34'="BmA")
+                '30'="BmA",'31'="BmA",'32'="BmA",'33'="BmA",'34'="BmA",'35'="BmA",'36'="BmA",'37'="BmA")
 
 lfdcsHF<-lfdcs_dataHF%>%
  {# Detect blank rows before modifying
