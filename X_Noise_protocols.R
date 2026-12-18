@@ -90,8 +90,8 @@ metadata <- read_csv(r"(R:\Science\CetaceanOPPNoise\CetaceanOPPNoise_2\PAM_metad
   filter(Deployment == deployment_code)
 
 #read in LTSA logger csv
-LTSA_data <-read_excel(paste0(r"(R:\Science\CetaceanOPPNoise\CetaceanOPPNoise_5\BaleenWhale_AcousticAnalysis\Deployments\)",data_source,"\\",
-                              deployment_code, r"(\Results\)",deployment_code,"_",sp_name,tier,"_LTSA.xls"), sheet=1)
+LTSA_data <-read_excel(paste0(r"(R:\Science\CetaceanOPPNoise\CetaceanOPPNoise_5\BaleenWhale_AcousticAnalysis\Deployments\MAR\)",deployment_code,
+                              r"(\Validation\)",deployment_code,"_Noise_LTSA.xls"), sheet=1)
 
 #prep logger csv to convert to annotations  
   LTSA_log <- LTSA_data %>%   
